@@ -3,7 +3,7 @@
 - **[Purdue OWL](https://owl.purdue.edu/owl/purdue_owl.html)**
 - **[bibme.org citation guide](http://www.bibme.org/citation-guide)**
 
-#Bias Checking and Verifying
+# Bias Checking and Verifying
 
 - **[American Public University System - How can I check for bias in the books, articles or web pages that I'm reading? ](https://apus.libanswers.com/faq/144927)**
 
@@ -21,7 +21,7 @@
 
 - **[HuffPost - How to Recognize a Fake News Story](https://www.huffpost.com/entry/fake-news-guide-facebook_n_5831c6aae4b058ce7aaba169?section=politics)**
 
-##Science Bias Checking and Verifying
+## Science Bias Checking and Verifying
 
 - **[American Public University System - What does "peer reviewed" mean?](https://apus.libanswers.com/faq/2154)**
 
