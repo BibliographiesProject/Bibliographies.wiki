@@ -5,6 +5,8 @@ This page is a list of all active bibliographies in the project.
 
 * [General Physics I & II](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Physics.md)
 
+* [Waves & Oscillations](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Waves%20and%20Oscillations.md)
+
 * [Math Methods](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Math%20Methods%20for%20Physicists.md)
 
 * [Classical Mechanics](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Classical%20Mechanics.md)
