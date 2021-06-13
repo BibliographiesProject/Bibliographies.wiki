@@ -5,13 +5,13 @@ This page is a list of all active bibliographies in the project.
 
 * [Classical Mechanics](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Classical%20Mechanics.md)
 
-*
+* [Electrodynamics](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Electrodynamics.md)
+
+* [Math Methods](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Math%20Methods%20for%20Physicists.md)
 
 *
 
-*
-
-*
+* [Statistical Mechanics](https://github.com/BibliographiesProject/Bibliographies/blob/fcc317a4dd2eb72e740ed84f960c0b3ad064a613/Science/Physical%20Sciences/Physics/Statistical%20Mechanics.md)
 
 *
 ## Chemistry:
