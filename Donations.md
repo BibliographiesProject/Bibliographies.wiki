@@ -1,5 +1,7 @@
 # [Monero](https://www.getmonero.org/get-started/what-is-monero/)
 
+## Currently Monero is the only accepted donation avenue
+
 Donating through Monero is the best option for any user to donate to the project. Follow these steps for a simple solution, and an untraceable way to donate to this project. 
 
 ## Straight Purchase
@@ -27,8 +29,6 @@ Donating through Monero is the best option for any user to donate to the project
 ---
 
 If you'd rather complete this process with Bitcoin (BTC) repeat these same steps. 
-
-## Currently Monero is the only accepted donation avenue
 
 # Public Key
 
