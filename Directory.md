@@ -1,5 +1,7 @@
 This page is a list of all active bibliographies in the project.
 
+Please see our plans and guides in order to see how to use these bibliographies as a curriculum. 
+
 # Science:
 ## Physics:
 
