@@ -37,3 +37,44 @@ Please see our plans and guides in order to see how to use these bibliographies 
 ## Chemical Engineering:
 
 # Mathematics:
+
+
+# Math
+
+* [Basic Algebra](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/BasicAlgebra.md)
+
+* [Precalculus](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/Pre-Calculus.md)
+
+* [Methods of Proof](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/ProofTechniques.md)
+
+* [Single Variable Calculus](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/SingleVariableCalculus.md)
+
+* [Multivariable Calculus](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/MultivariableCalculus.md)
+
+* [Linear Algebra](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/LinearAlgebra.md)
+
+* [Ordinary Differential Equations](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/Differential%20Equations.md)
+
+* [Set Theory](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/SetTheory.md)
+
+* [Real Analysis](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/RealAnalysis.md)
+
+* [Partial Differential Equations](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/PartialDifferentialEquations.md)
+
+* [Set Theory](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/SetTheory.md)
+
+* [Variational Calculus](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/CalculusofVariations.md)
+
+* [Topology](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/Topology.md)
+
+* [Differential Geometry](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/DifferentialGeometry.md)
+
+* [Discrete Mathematics]()
+
+* [Complex Analysis](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/ComplexAnalysis.md)
+
+* [Tensor Calculus](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/TensorCalculus.md)
+
+* [Functional Analysis](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/Functional%20Analysis.md)
+
+* [Stochastic Calculus](https://github.com/BibliographiesProject/Bibliographies/blob/a7db5b50a2706250e8cd3441a2d99d311884a6b6/Math/StochasticCalculus.md)
