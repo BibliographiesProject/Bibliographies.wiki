@@ -5,4 +5,4 @@ Welcome to the Bibliographies wiki! You can check the sidebar for different wiki
 * **[Bibliographies Github Wiki Directory](https://github.com/BibliographiesProject/Bibliographies/wiki/Directory)**
 * **[Helpful Resources](https://github.com/BibliographiesProject/Bibliographies/wiki/Helpful-Resources)**
 * **[Works in Progress](https://github.com/BibliographiesProject/Bibliographies/wiki/WIP)**
-* **[Donating](https://github.com/BibliographiesProject/Bibliographies/wiki/donations)
+* **[Donating](https://github.com/BibliographiesProject/Bibliographies/wiki/donations)**
