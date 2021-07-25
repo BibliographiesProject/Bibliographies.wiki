@@ -1,3 +1,5 @@
+# ***As this project has been worked on in the background, we have currently accepted a total of ***ZERO*** dollars from any outside individual. This project has been fully funded by myself @Bibliographies-Admin for the past 3 years. 
+
 # [Monero](https://www.getmonero.org/get-started/what-is-monero/)
 
 ## Currently Monero is the only accepted donation avenue
