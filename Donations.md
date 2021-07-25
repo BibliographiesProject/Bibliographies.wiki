@@ -1,5 +1,9 @@
 # ***As this project has been worked on in the background in private, we have currently accepted a total of ***ZERO*** dollars from any outside individual. This project has been fully funded by myself @Bibliographies-Admin for the past 3 years.***
 
+# What your money would be used for
+
+If you decide to donate, your funds will only go towards one avenue as of (7/25/2021), paying for GitHub or GitBook. The current expenditures for these sites and hosting currently are 20$ a month and will increase as new contributors become attached to the GitBook site.  
+
 # [Monero](https://www.getmonero.org/get-started/what-is-monero/)
 
 ## Currently Monero is the only accepted donation avenue
