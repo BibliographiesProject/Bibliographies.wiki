@@ -10,11 +10,6 @@ If you decide to donate, your funds will only go towards one avenue as of (7/25/
 
 Donating through Monero is the best option for any user to donate to the project. Follow these steps for a simple solution, and an untraceable way to donate to this project. 
 
-## Straight Purchase
-
-* Go to Kraken and purchase some Monero (XMR)
-
-* Send the Monero to your private wallet and send your swapped Monero to the public key presented below. 
 
 ## Swapping
 
@@ -31,6 +26,12 @@ Donating through Monero is the best option for any user to donate to the project
 * Once the transaction is completed open your XMR wallet. Send your swapped XMR to the public key that is listed below. 
 
 * You are now done
+
+## Straight Purchase
+
+* Go to Kraken and purchase some Monero (XMR)
+
+* Send the Monero to your private wallet and send your swapped Monero to the public key presented below. 
 
 ---
 
