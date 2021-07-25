@@ -4,5 +4,5 @@
 
 [Discord](https://discord.gg/jfxhPtk)
 
-[Email](bibliographies@pm.me)
+Email: bibliographies@pm.me
 
