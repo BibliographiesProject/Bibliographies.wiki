@@ -23,7 +23,7 @@ Donating through Monero is the best option for any user to donate to the project
 
 * Click "swap" and swap your LTC for some Monero. Select your created XMR wallet for the destination. 
 
-* Once the transaction is completed open your XMR wallet. Send your swapped XMR to the public key that is listed below. 
+* Once the transaction is completed open your XMR wallet. Send your swapped XMR to the public address that is listed below. 
 
 * You are now done
 
@@ -31,13 +31,13 @@ Donating through Monero is the best option for any user to donate to the project
 
 * Go to Kraken and purchase some Monero (XMR)
 
-* Send the Monero to your private wallet and send your swapped Monero to the public key presented below. 
+* Send the Monero to your private wallet and send your Monero to the public key presented below. 
 
 ---
 
-If you'd rather complete this process with Bitcoin (BTC) repeat these same steps. 
+If you'd rather complete this process with Bitcoin (BTC) repeat these same steps with BTC instead of LTC. 
 
-# Public Key
+# Public Address
 
 * Key: 846TNEj7NEm6Nxxnmebwh4eA6br3xwE3p1iChGiejKYKa4aMFrBiuuNDJ3qf3wbHMRWW17qkXwF4LeoyiZEhgSnQ3xYzcU8
 
