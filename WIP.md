@@ -10,8 +10,6 @@
 
 ## Physics
 
-- ~~Waves and Oscillations (W.I.P. Status Dec 25, 2020)~~
-
 - Newtonian Mechanics
 
 - Newtonian Electrostatics
@@ -86,7 +84,7 @@
 
 - Aeromechanics
 
-- Signals Analysis
+- Signal Analysis
 
 - Fluid Mechanics
 
@@ -125,7 +123,7 @@
 
 - Statics
 
-- Dynamics
+- [Engineering Dynamics](https://www.reddit.com/r/bibliographies/comments/akgwwe/engineering_dynamics/)  **Needs to be redone/ Extensive QA checkup**
 
 - Mechanics of Materials
 
